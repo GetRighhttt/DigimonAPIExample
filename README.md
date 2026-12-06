@@ -1,5 +1,7 @@
 # DigimonAPIExample
 
+![Amber handheld terminal displays a pixel paw print](docs/readme-header.jpg)
+
 ### Description :
 
 <p>One of the first apps I ever made! It just receives a response from<br>
